@@ -1,0 +1,4 @@
+# Custom Pi-hole Blocklist
+adnxs.com
+rubiconproject.com
+samsungacr.com
