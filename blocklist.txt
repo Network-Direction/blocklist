@@ -14,7 +14,6 @@
 ||adrecover.com^
 ||btloader.com^
 ||blockifyapp.com^
-xggd&f|x&gzo
 
 # --- Foreign Ad Networks, Gambling & Adult ---
 ||adriver.ru^
@@ -104,9 +103,6 @@ xggd&f|x&gzo
 ||applovin.com^
 ||applvn.com^
 ||unityads.unity3d.com^
-||iads.unity3d.com^
-||mediation.unity3d.com^
-||offerwall.unity3d.com^
 ||vungle.com^
 ||inmobi.com^
 ||inmobicdn.net^
